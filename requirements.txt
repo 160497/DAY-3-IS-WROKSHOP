@@ -1,0 +1,25 @@
+# core LangChain libraries (latest compatible versions recommended)
+langchain
+langchain-community
+langchain-huggingface
+langchain-groq
+
+# persistence / embedding backends
+chromadb
+
+# document handling
+pypdf
+
+# environment variable support
+python-dotenv   # previously "dotenv" was incorrect
+
+# models & embeddings
+sentence-transformers
+transformers
+
+# PyTorch – install CPU-only wheel on Windows to avoid DLL errors
+# see https://pytorch.org/get-started/locally/ for the correct command
+# example below; adjust version as needed
+# torch==2.1.1+cpu -f https://download.pytorch.org/whl/cpu/torch_stable.html
+torch
+
